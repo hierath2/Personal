@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - "assets"
+  
+website:
+  site-url: "https://joshuacharleshyatt.github.io/personal/"
+  title: "Joshua Hyatt"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: qualifications.qmd
+        text: Qualifications
+  open-graph:
+    locale: es_ES
+    site-name: "Joshua Hyatt"
+
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: false
+

@@ -1,0 +1,25 @@
+---
+title: Joshua Hyatt
+image: assets/profile.jpg
+about:
+  template: jolla
+  links:
+    - text: LinkedIn
+      icon: linkedin
+      url: "https://www.linkedin.com/in/joshuachyatt/"
+    - text: GitHub
+      icon: github
+      url: "https://github.com/joshuacharleshyatt"
+    - text: Email
+      icon: envelope
+      url: "mailto:joshuacharleshyatt@gmail.com" 
+    - text: Resume
+      icon: file-earmark-pdf
+      href: "https://joshuacharleshyatt.github.io/personal/assets/Joshua-Hyatt-Resume.pdf"
+comments: false
+---
+
+## About Me
+
+
+I am a pragmatic and results-oriented Data Scientist with over 10 years of experience delivering production-grade machine learning solutions across the automotive, finance, and education sectors. Passionate about solving real-world problems using statistical modeling, computer vision, and NLP. Proven ability to lead cross-functional projects, to design and implement robust MLOps pipelines using Databricks, Docker, and CI/CD best practices. Adept at working in collaborative environments and translating complex data into strategic business outcomes.
